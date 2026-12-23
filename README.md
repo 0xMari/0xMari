@@ -1,9 +1,41 @@
-## Hi there 👋
-### Latest personal projects
+## Hey, I'm Maria 👋
 
-- Fairy town: simple procedural fairy world [x](https://github.com/0xMari/fairytown)
-- Little Things: a scrolling blind box experience [x](https://github.com/0xMari/blindbox)
-- Portfolio website [x](https://github.com/0xMari/portfolio_v1.0)
+I'm an engineer based in Milan, interested in
+applied AI, software engineering and creative coding.
+
+I like building things that combine technical complexity
+with thoughtful user experiences, from AI agents
+to interactive 3D worlds.
+
+### Selected projects
+
+✈️ **Aethr** — AI-powered travel planner combining
+LLM agents, real-world travel data and budget constraints.
+
+[Backend](https://github.com/0xMari/llm_agents) ·
+[Frontend](https://github.com/0xMari/Aethr) ·
+[Live demo](https://aethr-three.vercel.app/)
+
+🧚 **Fairytown** — A procedurally generated
+interactive world built with Three.js.
+
+[Source](https://github.com/0xMari/fairytown) ·
+[Live demo](https://fairytown.vercel.app/)
+
+📦 **Little Things** — An interactive 3D blind box
+experience, from Blender to the browser.
+
+[Source](https://github.com/0xMari/blindbox) ·
+[Live demo](https://little-things-sigma.vercel.app/)
+
+### Currently exploring
+
+- LLM architectures and agentic systems
+- Machine learning and 3D generation
+- Real-time graphics and creative development
+
+[Portfolio](https://0xmari.vercel.app/) ·
+[LinkedIn](https://www.linkedin.com/in/maria-jyate/)
 
   
 <!--
